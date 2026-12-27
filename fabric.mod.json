@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "totally_legit",
+  "version": "${version}",
+  "name": "Totally Legit",
+  "description": "A clearly-labelled streamer economy and HUD simulation. No real currency or inventory value.",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.zyven.totallylegit.TotallyLegitMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

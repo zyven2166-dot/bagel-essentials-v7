@@ -1,0 +1,11 @@
+{
+  "paymentsEnabled": true,
+  "fakeItemsEnabled": true,
+  "hudEnabled": true,
+  "shopEnabled": true,
+  "spinEnabled": true,
+  "giveawaysEnabled": true,
+  "restartTimerEnabled": true,
+  "revealEnabled": true,
+  "actuallyRealItemIds": []
+}
